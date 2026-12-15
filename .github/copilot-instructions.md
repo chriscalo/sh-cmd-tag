@@ -11,11 +11,13 @@ sh-cmd-tag is a **Node.js ES module** library providing secure shell command exe
 ### Bootstrap and Test
 - **Run tests**: `npm test` -- takes ~2.2 seconds. NEVER CANCEL. Set timeout to 10+ minutes.
 - **Verbose tests**: `npm run test:verbose` -- includes debug output for troubleshooting
-- **Node.js version**: Uses Node.js v20+ (built-in test runner)
+- **Node.js version**: Uses Node.js 26.15.0, pinned in `volta.node` (built-in
+  test runner)
 
 ### Key Commands and Timing
 - `npm test` -- Runs ~140 tests in ~2.2 seconds. **NEVER CANCEL** - always wait for completion
-- `node --version` -- Check Node.js version (requires v18.0.0+, project uses v20+)
+- `node --version` -- Check Node.js version (requires 24.14.0+, or 25.4.0+ on
+  Node 25; project uses 26.15.0)
 - `node -e "import { sh, cmd } from './index.js'; ..."` -- Manual testing of functionality
 
 ### Development Dependencies
