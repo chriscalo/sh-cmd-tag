@@ -23,9 +23,9 @@
   ],
   "author": "chris.calo@gmail.com",
   "engines": {
-    "node": ">=18.0.0"
+    "node": "^24.14.0 || >=25.4.0"
   },
   "volta": {
-    "node": "24.22.3"
+    "node": "26.15.0"
   }
 }
